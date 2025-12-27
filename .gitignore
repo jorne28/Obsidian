@@ -1,0 +1,35 @@
+# Xcode
+xcuserdata/
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Build artifacts
+*.app
+*.framework
+*.xcarchive
+
+# IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# AppStorage
+UserDefaults.plist
